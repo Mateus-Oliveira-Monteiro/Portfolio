@@ -1,36 +1,73 @@
-# Portfólio · Mateus Oliveira Monteiro
+# 🌐 Portfolio · Mateus Oliveira Monteiro
 
-Site estático (HTML, CSS e JavaScript puros), sem etapa de build. Inglês é o idioma padrão, com troca para português, tema escuro/claro, idade calculada automaticamente e currículo em PDF gerado no próprio navegador.
+My personal portfolio website: who I am, where I've worked, my projects, community work, certifications and what's next (Canada in 2027, then a master's in Portugal). It is a **static site in plain HTML, CSS and JavaScript**, with no framework and no build step. All content lives in a single file, and the résumé PDF is generated in the browser from that same content.
 
-## Estrutura
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![jsPDF](https://img.shields.io/badge/jsPDF-r%C3%A9sum%C3%A9%20in%20the%20browser-555)
+![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
+
+> 🔗 **Live site:** [mateusmonteiro.dev](https://mateusmonteiro.dev)
+
+## Features
+
+- **Bilingual:** English by default, with a toggle to Portuguese. The choice is remembered in `localStorage`.
+- **Dark and light themes**, with the colors of both defined at the top of `css/style.css`.
+- **Résumé PDF generated on the spot** with jsPDF, in the selected language, always in sync with the site.
+- **Live age counter** calculated from the birth date (with decimals ticking in real time).
+- **Photo galleries with a lightbox** for robotics, events, teaching and personal life.
+- **No external dependencies at runtime:** fonts (Space Grotesk and JetBrains Mono) and jsPDF are served locally, so nothing depends on a CDN.
+
+## How it works
+
+```mermaid
+flowchart LR
+    C["js/content.js<br/>ALL the content<br/>(each text in en + pt)"] --> A["js/app.js<br/>rendering · language · theme<br/>gallery · age counter"]
+    C --> V["js/cv.js<br/>résumé generator<br/>(jsPDF)"]
+    A --> P["index.html<br/>+ css/style.css"]
+    V --> PDF[["Résumé PDF<br/>downloaded in the browser"]]
+    I[("assets/<br/>img · logos · video")] --> A
+```
+
+Page sections: hero · about · experience · international programs · projects · community · certifications · education · personal life · contact.
+
+## Structure
 
 ```
-index.html          página
-css/style.css       visual (cores dos dois temas no topo do arquivo)
-js/content.js       TODO O CONTEÚDO do site e do PDF (edite aqui)
-js/app.js           renderização, idioma, tema, galeria, contador de idade
-js/cv.js            gerador do currículo PDF (jsPDF)
-js/vendor/          jsPDF (local, não depende de CDN)
-fonts/              Space Grotesk e JetBrains Mono (locais)
-assets/img/         fotos em .webp
-assets/video/       vídeo de apresentação do IF
+index.html          the page
+css/style.css       styles (colors of both themes at the top of the file)
+js/content.js       ALL the content of the site and the PDF (edit here)
+js/app.js           rendering, language, theme, gallery, age counter
+js/cv.js            résumé PDF generator (jsPDF)
+js/vendor/          jsPDF (local copy, no CDN)
+fonts/              Space Grotesk and JetBrains Mono (local)
+assets/img/         photos in .webp
+assets/logos/       company and certification logos
+assets/video/       IF Sul de Minas course presentation video
 ```
 
-## Como atualizar
+## How to update
 
-1. Abra `js/content.js` e edite o texto (cada item tem `en` e `pt`).
-2. Para uma nova foto, coloque o arquivo em `assets/img/` (de preferência `.webp`, até 1400 px) e aponte o caminho no item correspondente.
-3. Atualize `LAST_UPDATED` no topo de `js/app.js`.
-4. O currículo PDF se atualiza sozinho, porque lê o mesmo `content.js`.
+1. Open `js/content.js` and edit the text (every item has `en` and `pt`).
+2. For a new photo, put the file in `assets/img/` (preferably `.webp`, up to 1400 px wide) and point to it in the matching item.
+3. Update `LAST_UPDATED` at the top of `js/app.js`.
+4. The résumé PDF updates itself, because it reads the same `content.js`.
 
-Para ver localmente: `python3 -m http.server` na pasta e abrir `http://localhost:8000`.
+## Running locally
 
-## Publicar de graça na Vercel com domínio próprio
+```bash
+python3 -m http.server
+```
 
-1. Crie um repositório no GitHub (ex.: `portfolio`) e envie esta pasta.
-2. Em vercel.com, entre com o GitHub, clique em **Add New → Project**, escolha o repositório e clique em **Deploy** (framework: *Other*, sem comando de build).
-3. Compre o domínio (ex.: `mateusmonteiro.dev` na Cloudflare, Porkbun ou Namecheap).
-4. Na Vercel: **Project → Settings → Domains → Add** e digite o domínio. A Vercel mostra os registros DNS (um `A` para o domínio raiz e um `CNAME` para `www`); cadastre-os no painel de onde comprou.
-5. Em poucos minutos o site fica no ar com HTTPS. Cada `git push` publica uma nova versão.
+Then open `http://localhost:8000`.
 
-Se o domínio final for outro, troque `site` em `profile.links` no `content.js` (é o link que aparece no rodapé do PDF).
+## Deployment
+
+The site is deployed on **Vercel** with a custom domain:
+
+1. Vercel project linked to this repository (framework: *Other*, no build command).
+2. The `mateusmonteiro.dev` domain added under **Project → Settings → Domains**, with the `A` (root) and `CNAME` (`www`) records set at the registrar.
+3. Every `git push` to `main` publishes a new version, with HTTPS.
+
+If the domain changes, update `site` in `profile.links` in `content.js` (it's the link shown in the PDF footer).
