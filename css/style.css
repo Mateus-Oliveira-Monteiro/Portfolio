@@ -145,7 +145,7 @@ button { font: inherit; color: inherit; }
 .halo { position: absolute; width: 70%; aspect-ratio: 1; left: 18%; top: 10%; border-radius: 50%; background: radial-gradient(circle, color-mix(in srgb, var(--accent-2) 40%, transparent), transparent 65%); filter: blur(20px); }
 [data-theme="light"] .halo { opacity: .5; }
 .hero-img { position: absolute; left: 50%; bottom: 6%; transform: translateX(-50%); transition: opacity .6s, transform .6s; filter: drop-shadow(0 20px 40px rgba(0,0,0,.45)); pointer-events: none; }
-.hero-img.then { height: 94%; width: auto; max-width: none; bottom: 5%; }
+.hero-img.then { height: 78%; width: auto; max-width: none; bottom: 5%; }
 .hero-img.now { height: 82%; width: auto; max-width: none; bottom: 6%; }
 .hero-visual[data-era="then"] .now, .hero-visual[data-era="now"] .then { opacity: 0; transform: translateX(-50%) scale(.96); }
 .hero-visual[data-era="now"] .frame { transform: rotate(3deg); }
