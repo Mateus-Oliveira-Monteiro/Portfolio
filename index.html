@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mateus Monteiro · Full-Stack Developer</title>
+  <meta name="claude:search" content="Personal portfolio website of a full-stack developer, with career timeline, work experience, projects, certifications, teaching and photos. Visitors switch between English and Portuguese, dark and light themes, and download a résumé PDF. Dark neon tech look with a then-and-now hero photo. Also known as a developer portfolio or online CV.">
+  <meta name="description" content="Portfolio of Mateus Oliveira Monteiro — full-stack developer, DevOps/SRE and AI enthusiast.">
+  <meta property="og:title" content="Mateus Monteiro · Full-Stack Developer">
+  <meta property="og:description" content="Full-stack developer, DevOps/SRE and AI enthusiast. Brazil → Canada.">
+  <meta property="og:image" content="assets/img/perfil-frente.webp">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0c12'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='monospace' font-weight='700' font-size='30' fill='%2322e5ff'%3EM%3C/text%3E%3C/svg%3E">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t) document.documentElement.setAttribute('data-theme', t);
+        var l = localStorage.getItem('lang');
+        if (l) document.documentElement.setAttribute('lang', l === 'pt' ? 'pt-BR' : 'en');
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#top" aria-label="Mateus Monteiro">
+      <span class="brand-mark">M</span><span class="brand-text">mateus<span class="accent">.</span>monteiro</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Main"></nav>
+    <div class="controls">
+      <button class="ctrl" id="langBtn" type="button" aria-label="Change language"><span data-lang="en">EN</span><span class="sep">/</span><span data-lang="pt">PT</span></button>
+      <button class="ctrl icon" id="themeBtn" type="button" aria-label="Toggle theme">
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M1.5 12h3M19.5 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+      </button>
+      <button class="btn btn-neon cv-btn" type="button" data-cv><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg><span data-i18n="cv">Résumé</span></button>
+      <button class="ctrl icon menu-btn" id="menuBtn" type="button" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="grid-bg" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow mono"><span class="dot"></span><span id="heroLocation"></span></p>
+          <h1 class="hero-name"><span class="hello" data-i18n="hello">Hi, I'm</span> <span id="heroName"></span></h1>
+          <p class="hero-roles mono" id="heroRoles"></p>
+          <p class="hero-headline" id="heroHeadline"></p>
+          <div class="hero-cta">
+            <button class="btn btn-neon" type="button" data-cv><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg><span data-i18n="cvLong">Download résumé (PDF)</span></button>
+            <a class="btn btn-ghost" href="#contact" data-i18n="talk">Let's talk</a>
+          </div>
+          <div class="age-card mono" aria-live="off">
+            <span class="age-k">const</span> <span class="age-v">age</span> = <span class="age-n" id="ageTicker">22.000000000</span>; <span class="age-c" id="ageComment">// years, live</span>
+          </div>
+        </div>
+        <div class="hero-visual" id="heroVisual">
+          <div class="frame" aria-hidden="true"></div>
+          <div class="halo" aria-hidden="true"></div>
+          <img class="hero-img then" id="imgThen" alt="" width="1200" height="807">
+          <img class="hero-img now" id="imgNow" alt="" width="888" height="1200">
+          <div class="era-chip mono" id="eraChip"></div>
+          <div class="era-toggle" role="group" aria-label="Then / now">
+            <button type="button" class="era-btn" data-era="then">2018</button>
+            <button type="button" class="era-btn" data-era="now" data-i18n="now">Today</button>
+          </div>
+        </div>
+      </div>
+      <ul class="stats" id="stats"></ul>
+    </section>
+
+    <section class="section" id="about">
+      <div class="wrap">
+        <h2 class="section-title"><span class="num mono">01</span><span data-i18n="navAbout">About</span></h2>
+        <div class="about-grid">
+          <div class="about-text" id="aboutText"></div>
+          <figure class="about-photo">
+            <img id="aboutPhoto" alt="" loading="lazy">
+            <div class="roots" id="roots"></div>
+          </figure>
+        </div>
+        <ol class="timeline" id="timeline"></ol>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="wrap">
+        <h2 class="section-title"><span class="num mono">02</span><span data-i18n="navExperience">Experience</span></h2>
+        <div class="xp-list" id="xpList"></div>
+      </div>
+    </section>
+
+    <section class="section" id="international">
+      <div class="wrap">
+        <h2 class="section-title"><span class="num mono">03</span><span data-i18n="navInternational">International</span></h2>
+        <div class="intl-grid" id="intlGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="wrap">
+        <h2 class="section-title"><span class="num mono">04</span><span data-i18n="navProjects">Projects</span></h2>
+        <div class="proj-featured" id="projFeatured"></div>
+        <div class="proj-grid" id="projGrid"></div>
+        <p class="more mono" id="moreProjects"></p>
+      </div>
+    </section>
+
+    <section class="section" id="community">
+      <div class="wrap">
+        <h2 class="section-title"><span class="num mono">05</span><span data-i18n="navCommunity">Teaching &amp; community</span></h2>
+        <div class="comm-list" id="commList"></div>
+      </div>
+    </section>
+
+    <section class="section" id="certifications">
+      <div class="wrap">
+        <h2 class="section-title"><span class="num mono">06</span><span data-i18n="navCerts">Certifications</span></h2>
+        <div class="cert-grid" id="certGrid"></div>
+        <div class="courses" id="courses"></div>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="wrap">
+        <h2 class="section-title"><span class="num mono">07</span><span data-i18n="navEducation">Education &amp; skills</span></h2>
+        <div class="edu-skills">
+          <ol class="edu-list" id="eduList"></ol>
+          <div>
+            <div class="skills" id="skills"></div>
+            <div class="langs" id="langs"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section personal" id="personal">
+      <div class="wrap">
+        <h2 class="section-title small"><span class="num mono">08</span><span id="personalTitle"></span></h2>
+        <p class="personal-intro" id="personalIntro"></p>
+        <div class="personal-gallery" id="personalGallery"></div>
+        <p class="books mono" id="books"></p>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="wrap">
+        <h2 class="contact-title" data-i18n="contactTitle">Let's build something.</h2>
+        <p class="contact-sub" data-i18n="contactSub">Open to internships, junior roles and collaborations — in Brazil, Canada, Portugal or remote.</p>
+        <div class="contact-links" id="contactLinks"></div>
+        <button class="btn btn-neon big" type="button" data-cv><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg><span data-i18n="cvLong">Download résumé (PDF)</span></button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer mono">
+    <span>© <span id="year"></span> Mateus Oliveira Monteiro</span>
+    <span id="updated"></span>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <button class="lb-close" type="button" aria-label="Close">×</button>
+    <button class="lb-nav lb-prev" type="button" aria-label="Previous">‹</button>
+    <img alt="">
+    <button class="lb-nav lb-next" type="button" aria-label="Next">›</button>
+    <p class="lb-cap mono"></p>
+  </div>
+
+  <script src="js/content.js"></script>
+  <script src="js/vendor/jspdf.umd.min.js" defer></script>
+  <script src="js/cv.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
