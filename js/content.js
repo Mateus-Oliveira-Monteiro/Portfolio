@@ -437,7 +437,7 @@ window.CONTENT = {
       school: "FIEC · Indaiatuba, SP",
       degree: { en: "IT Technical Course", pt: "Curso Técnico em T.I." },
       period: { en: "Jan 2021 – Jul 2022", pt: "jan 2021 – jul 2022" },
-      images: [{ src: "assets/img/fiec-tcc.webp", focus: "center 35%" }, { src: "assets/img/fiec-formatura-1.webp", focus: "center 15%" }, { src: "assets/img/fiec-formatura-2.webp", focus: "center 12%" }]
+      images: [{ src: "assets/img/fiec-tcc.webp", focus: "center 35%" }, { src: "assets/img/fiec-formatura-1.webp", focus: "center 15%" }, "assets/img/fiec-formatura-2.webp"]
     }
   ],
 
