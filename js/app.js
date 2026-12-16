@@ -69,7 +69,8 @@
     return list.map(function (it, i) {
       var src = typeof it === "string" ? it : it.src;
       var cap = typeof it === "string" ? "" : t(it.caption);
-      return '<button type="button" data-g="' + groupId + '" data-i="' + i + '" aria-label="' + esc(cap || "Open image") + '"><img src="' + src + '" alt="' + esc(cap) + '" loading="lazy">' + (cls === "cap" && cap ? "<span>" + esc(cap) + "</span>" : "") + "</button>";
+      var pos = it.focus ? ' style="object-position:' + it.focus + '"' : "";
+      return '<button type="button" data-g="' + groupId + '" data-i="' + i + '" aria-label="' + esc(cap || "Open image") + '"><img src="' + src + '" alt="' + esc(cap) + '" loading="lazy"' + pos + '>' + (cls === "cap" && cap ? "<span>" + esc(cap) + "</span>" : "") + "</button>";
     }).join("");
   }
 
@@ -102,6 +103,7 @@
     $("xpList").innerHTML = C.experience.map(function (x) {
       var current = /present|atual/i.test(t(x.period));
       return '<article class="xp reveal"><div class="xp-meta"><div class="period">' + esc(t(x.period)) + '</div><div class="company">' + esc(x.company) + '</div><div class="place">' + esc(t(x.place)) + "</div>" + (current ? '<span class="now-badge">● ' + u("current") + "</span>" : "") +
+        (x.logo ? '<div class="logo-plate' + (x.logoSquare ? " square" : "") + '"><img src="' + x.logo + '" alt="' + esc(x.logoLabel ? t(x.logoLabel) : x.company) + '" loading="lazy"></div>' + (x.logoLabel ? '<div class="logo-label">' + esc(t(x.logoLabel)) + "</div>" : "") : "") +
         '</div><div class="xp-body"><p class="role">' + esc(t(x.role)) + "</p>" + (t(x.about) ? '<p class="about">' + esc(t(x.about)) + "</p>" : "") +
         "<ul>" + t(x.highlights).map(function (h) { return "<li>" + emph(h) + "</li>"; }).join("") + "</ul>" +
         (x.link ? '<p><a class="ext" href="' + x.link.url + '" target="_blank" rel="noopener">' + esc(t(x.link.label)) + " ↗</a></p>" : "") + tags(x.stack) + "</div></article>";
@@ -139,8 +141,7 @@
 
     $("certGrid").innerHTML = C.certifications.map(function (c) {
       var done = c.status === "done";
-      var seal = c.icon === "aws" ? "AWS" : "GCP";
-      return '<a class="cert reveal ' + (done ? "done" : "progress") + '" href="' + P.links.credly + '" target="_blank" rel="noopener"><div class="seal ' + c.icon + '">' + seal + "</div><h3>" + esc(c.name) + '</h3><div class="iss">' + esc(c.issuer) + '</div><div class="st">' + (done ? "✓ " + u("earned") : "◌ " + u("inProgress")) + "</div></a>";
+      return '<a class="cert reveal ' + (done ? "done" : "progress") + '" href="' + P.links.credly + '" target="_blank" rel="noopener"><div class="seal"><img src="' + c.logo + '" alt="' + esc(c.issuer) + '"></div><h3>' + esc(c.name) + '</h3><div class="iss">' + esc(c.issuer) + '</div><div class="st">' + (done ? "✓ " + u("earned") : "◌ " + u("inProgress")) + "</div></a>";
     }).join("");
     $("courses").innerHTML = C.courses.map(function (c) { return '<span class="course">' + esc(t(c.name)) + "<b>" + c.hours + u("hours") + "</b></span>"; }).join("");
 
@@ -160,6 +161,7 @@
       mail: '<svg viewBox="0 0 24 24"><path d="M3 5h18v14H3z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 6l9 7 9-7" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>',
       li: '<svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.6 8.65 21 11.2 21 14.5V21h-4v-5.8c0-1.4-.03-3.2-1.95-3.2-1.95 0-2.25 1.52-2.25 3.1V21H9z"/></svg>',
       gh: '<svg viewBox="0 0 24 24"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.4c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.3-1.69-1.3-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.78 1.2 1.78 1.2 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.4-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>',
+      ig: '<svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.3" cy="6.7" r="1.2"/></svg>',
       cr: '<svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.5 14l-1.5 8 5-3 5 3-1.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>',
       ph: '<svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>'
     };
@@ -168,6 +170,7 @@
       '<a class="cl" href="' + P.links.linkedin + '" target="_blank" rel="noopener">' + ic.li + "<span>LinkedIn<small>mateus-oliveira-monteiro</small></span></a>" +
       '<a class="cl" href="' + P.links.github + '" target="_blank" rel="noopener">' + ic.gh + "<span>GitHub<small>Mateus-Oliveira-Monteiro</small></span></a>" +
       '<a class="cl" href="' + P.links.credly + '" target="_blank" rel="noopener">' + ic.cr + "<span>Credly<small>" + (lang === "pt" ? "Certificações" : "Certifications") + "</small></span></a>" +
+      '<a class="cl" href="' + P.links.instagram + '" target="_blank" rel="noopener">' + ic.ig + "<span>Instagram<small>@mateusomont</small></span></a>" +
       '<a class="cl" href="tel:+5519984605656">' + ic.ph + "<span>" + P.phone + "<small>" + esc(t(P.phoneNote)) + "</small></span></a>";
 
     $("year").textContent = new Date().getFullYear();
@@ -196,7 +199,12 @@
   }
 
   /* ---------- then / now ---------- */
-  var currentEra = "then", eraAuto = null, eraTouched = false;
+  var currentEra = "then", eraAuto = null;
+  function startEraLoop() {
+    clearInterval(eraAuto);
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    eraAuto = setInterval(function () { setEra(currentEra === "then" ? "now" : "then"); }, 5000);
+  }
   function setEra(e) {
     currentEra = e;
     $("heroVisual").setAttribute("data-era", e);
@@ -250,7 +258,7 @@
       return;
     }
     var era = e.target.closest(".era-btn");
-    if (era) { eraTouched = true; clearInterval(eraAuto); setEra(era.getAttribute("data-era")); return; }
+    if (era) { setEra(era.getAttribute("data-era")); startEraLoop(); return; }
     if (e.target.closest(".nav a")) { $("nav").classList.remove("open"); $("menuBtn").setAttribute("aria-expanded", "false"); }
   });
   lb.addEventListener("click", function (e) {
@@ -294,7 +302,7 @@
   render();
   tickAge(); setInterval(tickAge, 60);
   if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-    eraAuto = setInterval(function () { if (!eraTouched) setEra(currentEra === "then" ? "now" : "then"); }, 6000);
+    startEraLoop();
   }
   window.PORTFOLIO_LANG = function () { return lang; };
 })();

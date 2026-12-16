@@ -24,6 +24,7 @@ window.CONTENT = {
       github: "https://github.com/Mateus-Oliveira-Monteiro",
       linkedin: "https://www.linkedin.com/in/mateus-oliveira-monteiro-2144b923b/",
       credly: "https://www.credly.com/users/mateus-monteiro.3491e1d8",
+      instagram: "https://www.instagram.com/mateusomont/",
       site: "https://mateusmonteiro.dev" // endereço oficial do site (usado no PDF)
     },
     photoNow: "assets/img/perfil-frente-recorte.webp",
@@ -42,13 +43,13 @@ window.CONTENT = {
     title: { en: "The story so far", pt: "A história até aqui" },
     paragraphs: {
       en: [
-        "It started in 2018 with a LEGO robot. I led my school's robotics team at Colégio Meta — programming, building, everything — and we became champions at TPR, qualified for the OBR national stage in João Pessoa and won the Innovative Project award at FLL. That's when I knew what I wanted to do.",
+        "It started in 2018 with a LEGO robot. I led my school's robotics team at Colégio Meta — programming, building, everything — and we became champions of the TPR (São Paulo Robotics Tournament), qualified for the OBR national stage in João Pessoa and won the Innovative Project award at FLL. That's when I knew what I wanted to do.",
         "I took the IT technical course at FIEC (2021–2022), where my first real project went live: the registration system for Indaiatuba's blood donation campaigns. I was already working full time, so I chose IF Sul de Minas in Machado — one of the few top public universities that accepted my ENEM score and offered Information Systems at night — and moved across states for it.",
         "Since then I've worked in reliability engineering for Brazil's largest banks, mobile, front end for agribusiness and full-stack with AI. Along the way I came back to robotics as a coach: the team I trained took 2nd place in a regional OBR stage and reached the state finals — the same competition that started it all for me ten years earlier.",
         "Next chapter: in January 2027 I'm going to Canada on the ELAP scholarship (Sault College), and in September 2027 to Portugal for a double degree with a master's at UPB."
       ],
       pt: [
-        "Tudo começou em 2018 com um robô de LEGO. Eu liderava o time de robótica do Colégio Meta e fazia de tudo, da programação à montagem. Fomos campeões na TPR, nos classificamos para a etapa nacional da OBR em João Pessoa e ganhamos o prêmio de Projeto Inovador na FLL. Foi ali que eu soube o que queria fazer.",
+        "Tudo começou em 2018 com um robô de LEGO. Eu liderava o time de robótica do Colégio Meta e fazia de tudo, da programação à montagem. Fomos campeões do TPR (Torneio Paulista de Robótica), nos classificamos para a etapa nacional da OBR em João Pessoa e ganhamos o prêmio de Projeto Inovador na FLL. Foi ali que eu soube o que queria fazer.",
         "Fiz o técnico em T.I. na FIEC (2021–2022), onde meu primeiro projeto de verdade foi para o ar: o sistema de cadastro das campanhas de doação de sangue de Indaiatuba. Como eu já trabalhava em tempo integral, escolhi o IF Sul de Minas, em Machado. Era uma das poucas universidades públicas de qualidade que aceitavam minha nota do ENEM e tinham Sistemas de Informação à noite. Mudei de estado por isso.",
         "Desde então trabalhei com engenharia de confiabilidade para os maiores bancos do Brasil, mobile, front-end para o agronegócio e full-stack com IA. No caminho voltei à robótica como treinador: o time que preparei ficou em 2º lugar numa etapa regional da OBR e chegou à estadual, a mesma competição que começou tudo para mim dez anos antes.",
         "Próximo capítulo: em janeiro de 2027 vou para o Canadá com a bolsa ELAP (Sault College) e, em setembro de 2027, para Portugal, numa dupla diplomação com mestrado na UPB."
@@ -69,6 +70,7 @@ window.CONTENT = {
   experience: [
     {
       company: "HVAR",
+      logo: "assets/logos/hvar.webp",
       role: { en: "Full-Stack Developer Intern", pt: "Estagiário Full-Stack" },
       period: { en: "Mar 2026 – Present", pt: "mar 2026 – atual" },
       place: { en: "São Paulo · Remote", pt: "São Paulo · Remoto" },
@@ -91,19 +93,21 @@ window.CONTENT = {
     },
     {
       company: "EMBRAPII · IFSULDEMINAS",
+      logo: "assets/logos/cooxupe.webp", logoSquare: true,
+      logoLabel: { en: "Partner: Cooxupé", pt: "Parceira: Cooxupé" },
       role: { en: "Front-End Developer (research scholarship)", pt: "Desenvolvedor Front-End (bolsista)" },
       period: { en: "Jun 2025 – Present", pt: "jun 2025 – atual" },
       place: { en: "Machado, MG · Remote", pt: "Machado, MG · Remoto" },
-      about: { en: "EMBRAPII Coffee Agroindustry hub at IF Sul de Minas, building Novo SISMET — a weather-intelligence platform for coffee growing.", pt: "Polo EMBRAPII de Agroindústria do Café do IF Sul de Minas, que desenvolve o Novo SISMET, uma plataforma de inteligência climática para a cafeicultura." },
+      about: { en: "EMBRAPII Coffee Agroindustry hub at IF Sul de Minas, building Novo SISMET with Cooxupé — a weather-intelligence platform for coffee growing.", pt: "Polo EMBRAPII de Agroindústria do Café do IF Sul de Minas, que desenvolve com a Cooxupé o Novo SISMET, uma plataforma de inteligência climática para a cafeicultura." },
       highlights: {
         en: [
-          "Develop the front end of Novo SISMET, a weather-intelligence web platform used by thousands of coffee growers across southern Minas Gerais, built with a major coffee cooperative.",
-          "Worked on nearly every module: climate dashboards, interactive station maps (Leaflet + clustering), ECharts graphs, alerts, station management and PDF/Excel report exports — fed daily by Davis and cooperative-owned weather stations.",
+          "Develop the front end of Novo SISMET, a weather-intelligence web platform used by thousands of coffee growers across southern Minas Gerais, built in partnership with Cooxupé.",
+          "Worked on nearly every module: climate dashboards, interactive station maps (Leaflet + clustering), ECharts graphs, alerts, station management and PDF/Excel report exports — fed daily by Davis stations and Cooxupé's own weather stations.",
           "Integrate Spring Boot APIs, real-time updates over WebSocket (STOMP/SockJS) and Azure AD sign-in (MSAL), in a 12-developer Scrum team (dailies, plannings, retros) coordinated by professors."
         ],
         pt: [
-          "Desenvolvo o front-end do Novo SISMET, uma plataforma web de inteligência climática usada por milhares de cafeicultores do Sul de Minas, construída com uma grande cooperativa de café.",
-          "Atuei em quase todos os módulos: dashboards climáticos, mapas interativos de estações (Leaflet + clusterização), gráficos em ECharts, alertas, gestão de estações e exportação de relatórios em PDF/Excel, alimentados diariamente por estações Davis e estações próprias da cooperativa.",
+          "Desenvolvo o front-end do Novo SISMET, uma plataforma web de inteligência climática usada por milhares de cafeicultores do Sul de Minas, construída em parceria com a Cooxupé.",
+          "Atuei em quase todos os módulos: dashboards climáticos, mapas interativos de estações (Leaflet + clusterização), gráficos em ECharts, alertas, gestão de estações e exportação de relatórios em PDF/Excel, alimentados diariamente por estações Davis e estações próprias da Cooxupé.",
           "Integro APIs Spring Boot, atualizações em tempo real via WebSocket (STOMP/SockJS) e login com Azure AD (MSAL), numa equipe Scrum de 12 desenvolvedores (dailies, plannings e retros) coordenada por professores."
         ]
       },
@@ -111,6 +115,7 @@ window.CONTENT = {
     },
     {
       company: "Gass Company",
+      logo: "assets/logos/gass.webp", logoSquare: true,
       role: { en: "Mobile Developer Intern", pt: "Estagiário Dev Mobile" },
       period: { en: "May 2025 – Jul 2025", pt: "mai 2025 – jul 2025" },
       place: { en: "São Paulo · Remote", pt: "São Paulo · Remoto" },
@@ -129,6 +134,7 @@ window.CONTENT = {
     },
     {
       company: "NTT DATA",
+      logo: "assets/logos/ntt-data.webp",
       role: { en: "Site Reliability Engineer", pt: "Engenheiro de Confiabilidade (SRE)" },
       period: { en: "Jan 2023 – Apr 2024", pt: "jan 2023 – abr 2024" },
       place: { en: "Indaiatuba, SP · Full time", pt: "Indaiatuba, SP · Tempo integral" },
@@ -149,6 +155,7 @@ window.CONTENT = {
     },
     {
       company: "FIEC",
+      logo: "assets/logos/fiec.webp",
       role: { en: "Front-End Developer Intern", pt: "Estagiário Dev Front-End" },
       period: { en: "May 2022 – Jul 2022", pt: "mai 2022 – jul 2022" },
       place: { en: "Indaiatuba, SP", pt: "Indaiatuba, SP" },
@@ -168,6 +175,7 @@ window.CONTENT = {
     },
     {
       company: "eKaizen Digital",
+      logo: "assets/logos/ekaizen.webp",
       role: { en: "Front-End Developer Intern", pt: "Estagiário Dev Front-End" },
       period: { en: "Mar 2022 – May 2022", pt: "mar 2022 – mai 2022" },
       place: { en: "Indaiatuba, SP · On site", pt: "Indaiatuba, SP · Presencial" },
@@ -346,7 +354,7 @@ window.CONTENT = {
         en: "Main host and do-it-all organizer of IF Sul de Minas' computing conference: 500+ students, 8 talks and 10 workshops. I handled speakers, schedules, workshops and prizes.",
         pt: "Apresentador principal e o faz-tudo da organização da jornada de computação do IF Sul de Minas: mais de 500 alunos, 8 palestras e 10 minicursos. Cuidei de palestrantes, horários, minicursos e brindes."
       },
-      images: ["assets/img/jornada-x-apresentador.webp", "assets/img/jornada-x-com-palestrante.webp"]
+      images: [{ src: "assets/img/jornada-x-apresentador.webp", focus: "center 12%" }, { src: "assets/img/jornada-x-com-palestrante.webp", focus: "center 8%" }]
     },
     {
       title: { en: "Speaker · XI Jornada da Computação", pt: "Palestrante · XI Jornada da Computação" },
@@ -395,9 +403,9 @@ window.CONTENT = {
   ],
 
   certifications: [
-    { name: "AWS Certified Cloud Practitioner", issuer: "Amazon Web Services", status: "done", icon: "aws" },
-    { name: "Google Cloud Digital Leader", issuer: "Google Cloud", status: "done", icon: "gcp" },
-    { name: "AWS Certified Solutions Architect – Associate", issuer: "Amazon Web Services", status: "progress", icon: "aws" }
+    { name: "AWS Certified Cloud Practitioner", issuer: "Amazon Web Services", status: "done", logo: "assets/logos/aws.svg" },
+    { name: "Google Cloud Digital Leader", issuer: "Google Cloud", status: "done", logo: "assets/logos/google-cloud.svg" },
+    { name: "AWS Certified Solutions Architect – Associate", issuer: "Amazon Web Services", status: "progress", logo: "assets/logos/aws.svg" }
   ],
   courses: [
     { name: { en: "SRE training track (Udemy)", pt: "Trilha de capacitação S.R.E (Udemy)" }, hours: 100 },
@@ -450,8 +458,8 @@ window.CONTENT = {
   roots: {
     title: { en: "Where it started", pt: "Onde tudo começou" },
     text: {
-      en: "Colégio Meta, 2018: team leader, programmer and builder. Champions at TPR, OBR national stage in João Pessoa and the FLL Innovative Project award.",
-      pt: "Colégio Meta, 2018: líder, programador e montador do time. Campeões na TPR, etapa nacional da OBR em João Pessoa e prêmio de Projeto Inovador na FLL."
+      en: "Colégio Meta, 2018: team leader, programmer and builder. Champions of the TPR (São Paulo Robotics Tournament), OBR national stage in João Pessoa and the FLL Innovative Project award.",
+      pt: "Colégio Meta, 2018: líder, programador e montador do time. Campeões do TPR (Torneio Paulista de Robótica), etapa nacional da OBR em João Pessoa e prêmio de Projeto Inovador na FLL."
     },
     images: ["assets/img/robotica-2018-robo-na-mao.webp", "assets/img/robotica-2018-equipe-meta.webp"]
   },

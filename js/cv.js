@@ -9,13 +9,13 @@
       summary: "Full-stack developer with experience in SRE/observability for Brazil's largest banks, Angular front end for a weather-intelligence platform used by thousands of coffee growers, and full-stack + AI automation that cut 95% of the time and cost of an expense flow. Robotics coach, conference host and speaker. Awarded the ELAP scholarship (Canada, 2027) and a funded double-degree master's in Portugal (2027-2028).",
       location: "Brazil / Canada (2027)", inProgress: "in progress", file: "Mateus_Monteiro_Resume_EN.pdf",
       footer: "Always up-to-date version: portfolio website", page: "Page",
-      eduNotes: ["Funded double degree: R$ 20k grant, 1 of 2 spots in my class", "ELAP scholarship (Government of Canada): the only spot among 10 institutions", "", ""],
+      eduNotes: ["Funded double degree: R$ 20k grant, 1 of 2 spots in my class", "ELAP scholarship (Government of Canada): the only spot among 10 institutions", "Thesis: CellScan, AI for automated cell counting in microscopy", "Final project presented: FUB - Fazendo um Bico, a gig-work marketplace in React"],
       comm: [
         "Robotics coach, Autobots (IF Sul de Minas, 2025-2026): coached 5 students for the OBR; 2nd place at Feira ET (Varginha, 2026) and state stage.",
         "Main host & organizer, X Jornada da Computação (2025): 500+ students, 8 talks, 10 workshops.",
         "Speaker, XI Jornada da Computação (Oct 2026): \"From process design to solution\", invited by my HVAR manager; ~100 viewers.",
         "Volunteer teaching: robotics (LEGO/Arduino) for ~10 local schools (10-40 students each); Google Sheets & Docs for ~20 Business Administration students; teaching assistant in Databases II, Data Structures II and Cybersecurity.",
-        "2018: robotics team leader at Colégio Meta: champions at TPR, OBR national stage (João Pessoa), FLL Innovative Project award."
+        "2018: robotics team leader at Colégio Meta: champions of the TPR (São Paulo Robotics Tournament), OBR national stage (João Pessoa), FLL Innovative Project award."
       ]
     },
     pt: {
@@ -24,13 +24,13 @@
       summary: "Desenvolvedor full-stack com experiência em SRE/observabilidade para os maiores bancos do Brasil, front-end em Angular para uma plataforma de inteligência climática usada por milhares de cafeicultores e automação full-stack com IA que reduziu em 95% o tempo e o custo de um fluxo de despesas. Treinador de robótica, apresentador de evento e palestrante. Contemplado com a bolsa ELAP (Canadá, 2027) e com dupla diplomação com mestrado subsidiado em Portugal (2027-2028).",
       location: "Brasil / Canadá (2027)", inProgress: "em andamento", file: "Mateus_Monteiro_Curriculo_PT.pdf",
       footer: "Versão sempre atualizada: site do portfólio", page: "Página",
-      eduNotes: ["Dupla diplomação subsidiada: R$ 20 mil, 1 de 2 vagas da turma", "Bolsa ELAP (governo do Canadá): vaga única entre 10 instituições", "", ""],
+      eduNotes: ["Dupla diplomação subsidiada: R$ 20 mil, 1 de 2 vagas da turma", "Bolsa ELAP (governo do Canadá): vaga única entre 10 instituições", "TCC: CellScan, IA para contagem automatizada de células em microscopia", "TCC apresentado: FUB - Fazendo um Bico, plataforma de bicos em React"],
       comm: [
         "Treinador de robótica, Autobots (IF Sul de Minas, 2025-2026): treinei 5 alunos para a OBR; 2º lugar na Feira ET (Varginha, 2026) e etapa estadual.",
         "Apresentador principal e organizador da X Jornada da Computação (2025): mais de 500 alunos, 8 palestras e 10 minicursos.",
         "Palestrante na XI Jornada da Computação (out 2026): \"Do desenho de processo à solução\", a convite do meu gestor na HVAR; cerca de 100 espectadores.",
         "Ensino voluntário: robótica (LEGO/Arduino) para cerca de 10 escolas da região (10 a 40 alunos cada); Google Planilhas e Docs para cerca de 20 alunos de Administração; monitor em Banco de Dados 2, Estrutura de Dados 2 e Cibersegurança.",
-        "2018: líder do time de robótica do Colégio Meta: campeões na TPR, etapa nacional da OBR (João Pessoa), prêmio Projeto Inovador na FLL."
+        "2018: líder do time de robótica do Colégio Meta: campeões do TPR (Torneio Paulista de Robótica), etapa nacional da OBR (João Pessoa), prêmio Projeto Inovador na FLL."
       ]
     }
   };
@@ -72,10 +72,10 @@
       y += 1.5;
     }
     function section(title) {
-      need(40); y += 7;
+      need(40); y += 4;
       font("bold", 10.5); color(ACC);
       doc.text(clean(title).toUpperCase(), X, y + 9, { charSpace: .6 });
-      y += 15; doc.setDrawColor(LINE[0], LINE[1], LINE[2]); doc.setLineWidth(.7); doc.line(X, y, X + CW, y); y += 8;
+      y += 14; doc.setDrawColor(LINE[0], LINE[1], LINE[2]); doc.setLineWidth(.7); doc.line(X, y, X + CW, y); y += 8;
     }
     function rowHead(left, right, sub) {
       need(34);
@@ -87,7 +87,7 @@
         else { font("normal", 9); color(MUT); doc.text(clean(right), X + CW, y + 9, { align: "right" }); }
       }
       y += 14;
-      if (sub) { font("italic", 9.4); color(MUT); var sl = doc.splitTextToSize(clean(sub), CW); sl.forEach(function (l) { doc.text(l, X, y + 8); y += 12; }); }
+      if (sub) { font("italic", 9.4); color(MUT); var sl = doc.splitTextToSize(clean(sub), CW * 0.78); sl.forEach(function (l) { doc.text(l, X, y + 8); y += 12; }); }
       y += 2;
     }
 
@@ -121,7 +121,8 @@
 
     section(T.intlT);
     C.education.forEach(function (e, i) {
-      rowHead(t(e.degree), t(e.period), e.school + (T.eduNotes[i] ? "  ·  " + T.eduNotes[i] : ""));
+      rowHead(t(e.degree), t(e.period), e.school);
+      if (T.eduNotes[i]) { y -= 2; font("normal", 9); color(MUT); doc.splitTextToSize(clean(T.eduNotes[i]), CW * 0.78).forEach(function (l) { need(11.5); doc.text(l, X, y + 8); y += 11.5; }); y += 4; }
     });
 
     section(T.projT);
