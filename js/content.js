@@ -43,13 +43,13 @@ window.CONTENT = {
     title: { en: "The story so far", pt: "A história até aqui" },
     paragraphs: {
       en: [
-        "It started in 2018 with a LEGO robot. I led my school's robotics team at Colégio Meta — programming, building, everything — and we became champions of the TPR (São Paulo Robotics Tournament), qualified for the OBR national stage in João Pessoa and won the Innovative Project award at FLL. That's when I knew what I wanted to do.",
+        "It started in 2018 with a LEGO robot. I led my school's robotics team at Colégio Meta — programming, building, everything — and we became champions of the TPR (São Paulo Robotics Tournament), qualified for the national stage of the OBR (Brazilian Robotics Olympiad) in João Pessoa and won the Innovative Project award at the FLL (FIRST LEGO League). That's when I knew what I wanted to do.",
         "I took the IT technical course at FIEC (2021–2022), where my first real project went live: the registration system for Indaiatuba's blood donation campaigns. I was already working full time, so I chose IF Sul de Minas in Machado — one of the few top public universities that accepted my ENEM score and offered Information Systems at night — and moved across states for it.",
         "Since then I've worked in reliability engineering for Brazil's largest banks, mobile, front end for agribusiness and full-stack with AI. Along the way I came back to robotics as a coach: the team I trained took 2nd place in a regional OBR stage and reached the state finals — the same competition that started it all for me ten years earlier.",
         "Next chapter: in January 2027 I'm going to Canada on the ELAP scholarship (Sault College), and in September 2027 to Portugal for a double degree with a master's at UPB."
       ],
       pt: [
-        "Tudo começou em 2018 com um robô de LEGO. Eu liderava o time de robótica do Colégio Meta e fazia de tudo, da programação à montagem. Fomos campeões do TPR (Torneio Paulista de Robótica), nos classificamos para a etapa nacional da OBR em João Pessoa e ganhamos o prêmio de Projeto Inovador na FLL. Foi ali que eu soube o que queria fazer.",
+        "Tudo começou em 2018 com um robô de LEGO. Eu liderava o time de robótica do Colégio Meta e fazia de tudo, da programação à montagem. Fomos campeões do TPR (Torneio Paulista de Robótica), nos classificamos para a etapa nacional da OBR (Olimpíada Brasileira de Robótica) em João Pessoa e ganhamos o prêmio de Projeto Inovador na FLL (FIRST LEGO League). Foi ali que eu soube o que queria fazer.",
         "Fiz o técnico em T.I. na FIEC (2021–2022), onde meu primeiro projeto de verdade foi para o ar: o sistema de cadastro das campanhas de doação de sangue de Indaiatuba. Como eu já trabalhava em tempo integral, escolhi o IF Sul de Minas, em Machado. Era uma das poucas universidades públicas de qualidade que aceitavam minha nota do ENEM e tinham Sistemas de Informação à noite. Mudei de estado por isso.",
         "Desde então trabalhei com engenharia de confiabilidade para os maiores bancos do Brasil, mobile, front-end para o agronegócio e full-stack com IA. No caminho voltei à robótica como treinador: o time que preparei ficou em 2º lugar numa etapa regional da OBR e chegou à estadual, a mesma competição que começou tudo para mim dez anos antes.",
         "Próximo capítulo: em janeiro de 2027 vou para o Canadá com a bolsa ELAP (Sault College) e, em setembro de 2027, para Portugal, numa dupla diplomação com mestrado na UPB."
@@ -58,7 +58,7 @@ window.CONTENT = {
   },
 
   timeline: [
-    { year: "2018", text: { en: "Robotics team leader · OBR national stage · FLL Innovative Project award", pt: "Líder do time de robótica · etapa nacional da OBR · prêmio Projeto Inovador na FLL" } },
+    { year: "2018", text: { en: "Robotics team leader · OBR (Brazilian Robotics Olympiad) national stage · FLL (FIRST LEGO League) Innovative Project award", pt: "Líder do time de robótica · etapa nacional da OBR (Olimpíada Brasileira de Robótica) · prêmio Projeto Inovador na FLL (FIRST LEGO League)" } },
     { year: "2021", text: { en: "IT technical course at FIEC", pt: "Técnico em T.I. na FIEC" } },
     { year: "2022", text: { en: "First internships · blood donation system goes live", pt: "Primeiros estágios · sistema de doação de sangue vai ao ar" } },
     { year: "2023", text: { en: "SRE at NTT DATA · starts Information Systems at IF Sul de Minas", pt: "SRE na NTT DATA · início de Sistemas de Informação no IF Sul de Minas" } },
@@ -342,8 +342,8 @@ window.CONTENT = {
       title: { en: "Robotics coach · Autobots (IF Sul de Minas)", pt: "Treinador de robótica · Autobots (IF Sul de Minas)" },
       period: "2025 – 2026",
       text: {
-        en: "1 year as a volunteer and 6 months as an extension scholar in the robotics group. Coached 5 technical high-school students for the OBR: 2nd place at Feira ET (Varginha, 2026) and a spot in the state stage — the competition where I started, ten years later, now on the other side.",
-        pt: "1 ano como voluntário e 6 meses como bolsista de extensão no grupo de robótica. Treinei 5 alunos do ensino técnico para a OBR: 2º lugar na Feira ET (Varginha, 2026) e vaga na etapa estadual. A competição onde comecei, dez anos depois, agora do outro lado."
+        en: "1 year as a volunteer and 6 months as an extension scholar in the robotics group. Coached 5 technical high-school students for the OBR (Brazilian Robotics Olympiad): 2nd place at Feira ET (Varginha, 2026) and a spot in the state stage — the competition where I started, ten years later, now on the other side.",
+        pt: "1 ano como voluntário e 6 meses como bolsista de extensão no grupo de robótica. Treinei 5 alunos do ensino técnico para a OBR (Olimpíada Brasileira de Robótica): 2º lugar na Feira ET (Varginha, 2026) e vaga na etapa estadual. A competição onde comecei, dez anos depois, agora do outro lado."
       },
       images: ["assets/img/obr-tecnico-premiacao.webp", "assets/img/obr-tecnico-segundo-lugar.webp", "assets/img/obr-tecnico-equipe.webp", "assets/img/obr-tecnico-time.webp"]
     },
@@ -460,8 +460,8 @@ window.CONTENT = {
   roots: {
     title: { en: "Where it started", pt: "Onde tudo começou" },
     text: {
-      en: "Colégio Meta, 2018: team leader, programmer and builder. Champions of the TPR (São Paulo Robotics Tournament), OBR national stage in João Pessoa and the FLL Innovative Project award.",
-      pt: "Colégio Meta, 2018: líder, programador e montador do time. Campeões do TPR (Torneio Paulista de Robótica), etapa nacional da OBR em João Pessoa e prêmio de Projeto Inovador na FLL."
+      en: "Colégio Meta, 2018: team leader, programmer and builder. Champions of the TPR (São Paulo Robotics Tournament), OBR (Brazilian Robotics Olympiad) national stage in João Pessoa and the FLL (FIRST LEGO League) Innovative Project award.",
+      pt: "Colégio Meta, 2018: líder, programador e montador do time. Campeões do TPR (Torneio Paulista de Robótica), etapa nacional da OBR (Olimpíada Brasileira de Robótica) em João Pessoa e prêmio de Projeto Inovador na FLL (FIRST LEGO League)."
     },
     images: ["assets/img/robotica-2018-robo-na-mao.webp", "assets/img/robotica-2018-equipe-meta.webp"]
   },
