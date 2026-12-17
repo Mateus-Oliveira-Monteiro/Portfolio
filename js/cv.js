@@ -14,7 +14,7 @@
         "Robotics coach, Autobots (IF Sul de Minas, 2025-2026): coached 5 students for the OBR; 2nd place at Feira ET (Varginha, 2026) and state stage.",
         "Main host & organizer, X Jornada da Computação (2025): 500+ students, 8 talks, 10 workshops.",
         "Speaker, XI Jornada da Computação (Oct 2026): \"From process design to solution\", invited by my HVAR manager; ~100 viewers.",
-        "Volunteer teaching: robotics (LEGO/Arduino) for ~10 local schools (10-40 students each); Google Sheets & Docs for ~20 Business Administration students; teaching assistant in Databases II, Data Structures II and Cybersecurity.",
+        "Volunteer teaching: robotics (LEGO/Arduino) at ~10 local schools; Google Sheets & Docs for ~20 Business students; TA in 3 courses; co-advised the robot \"RAIA\", 2nd place at FeCTeC 2025 (honorable mention).",
         "2018: robotics team leader at Colégio Meta: champions of the TPR (São Paulo Robotics Tournament), OBR national stage (João Pessoa), FLL Innovative Project award."
       ]
     },
@@ -29,7 +29,7 @@
         "Treinador de robótica, Autobots (IF Sul de Minas, 2025-2026): treinei 5 alunos para a OBR; 2º lugar na Feira ET (Varginha, 2026) e etapa estadual.",
         "Apresentador principal e organizador da X Jornada da Computação (2025): mais de 500 alunos, 8 palestras e 10 minicursos.",
         "Palestrante na XI Jornada da Computação (out 2026): \"Do desenho de processo à solução\", a convite do meu gestor na HVAR; cerca de 100 espectadores.",
-        "Ensino voluntário: robótica (LEGO/Arduino) para cerca de 10 escolas da região (10 a 40 alunos cada); Google Planilhas e Docs para cerca de 20 alunos de Administração; monitor em Banco de Dados 2, Estrutura de Dados 2 e Cibersegurança.",
+        "Ensino voluntário: robótica (LEGO/Arduino) em cerca de 10 escolas; Planilhas e Docs para ~20 alunos de Administração; monitor em 3 disciplinas; coorientei o robô \"RAIA\", 2º lugar na FeCTeC 2025 (menção honrosa).",
         "2018: líder do time de robótica do Colégio Meta: campeões do TPR (Torneio Paulista de Robótica), etapa nacional da OBR (João Pessoa), prêmio Projeto Inovador na FLL."
       ]
     }

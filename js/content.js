@@ -366,12 +366,13 @@ window.CONTENT = {
       images: ["assets/img/palestra-jornada-xi-anuncio.webp"]
     },
     {
-      title: { en: "Teaching assistant in 3 courses", pt: "Monitor em 3 disciplinas" },
+      title: { en: "Teaching assistant & science-fair mentor", pt: "Monitor e mentor em feira de ciências" },
       period: { en: "Volunteer", pt: "Voluntário" },
       text: {
-        en: "Databases II, Data Structures II and Cybersecurity.",
-        pt: "Banco de Dados 2, Estrutura de Dados 2 e Cibersegurança."
-      }
+        en: "Teaching assistant in Databases II, Data Structures II and Cybersecurity. I also co-advised technical high-school students on \"RAIA – AI Assistance Robot\", which took 2nd place in Technology, Engineering & Innovation at IF Sul de Minas' 3rd Science, Technology and Culture Fair (FeCTeC, Oct 2025), earning me an honorable mention.",
+        pt: "Monitor em Banco de Dados 2, Estrutura de Dados 2 e Cibersegurança. Também coorientei alunos do ensino técnico no \"RAIA – Robô de Assistência com Inteligência Artificial\", que ficou em 2º lugar em Tecnologia, Engenharia e Inovação na 3ª Feira de Ciência, Tecnologia e Cultura do IF Sul de Minas (FeCTeC, out 2025), o que me rendeu uma menção honrosa."
+      },
+      images: [{ src: "assets/img/fectec-mencao-honrosa.webp", caption: { en: "Honorable mention — FeCTeC 2025", pt: "Menção honrosa — FeCTeC 2025" } }]
     },
     {
       title: { en: "Robotics workshops for local schools", pt: "Minicursos de robótica para escolas da região" },
@@ -431,7 +432,8 @@ window.CONTENT = {
       school: "Instituto Federal Sul de Minas · Machado, MG",
       degree: { en: "B.Sc. in Information Systems", pt: "Bacharelado em Sistemas de Informação" },
       period: { en: "2023 – present · thesis approved in 2026", pt: "2023 – atual · TCC aprovado em 2026" },
-      note: { en: "Graduation after the international programs, which are part of the degree.", pt: "A colação acontece depois das experiências internacionais, que fazem parte do curso." }
+      note: { en: "Graduation after the international programs, which are part of the degree.", pt: "A colação acontece depois das experiências internacionais, que fazem parte do curso." },
+      images: [{ src: "assets/img/if-turma-jornada.webp", caption: { en: "Information Systems class at IF Sul de Minas", pt: "Turma de Sistemas de Informação no IF Sul de Minas" } }, { src: "assets/img/if-futebol.webp", caption: { en: "Football with classmates and professors", pt: "Futebol com colegas e professores" } }]
     },
     {
       school: "FIEC · Indaiatuba, SP",
