@@ -25,7 +25,7 @@ window.CONTENT = {
       linkedin: "https://www.linkedin.com/in/mateus-oliveira-monteiro-2144b923b/",
       credly: "https://www.credly.com/users/mateus-monteiro.3491e1d8",
       instagram: "https://www.instagram.com/mateusomont/",
-      site: "https://mateusmonteiro.dev" // endereço oficial do site (usado no PDF)
+      site: "https://mateusmonteiro.com" // endereço oficial do site (usado no PDF)
     },
     photoNow: "assets/img/perfil-frente-recorte.webp",
     photoThen: "assets/img/hero-robo-recorte.webp",

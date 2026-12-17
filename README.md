@@ -8,7 +8,7 @@ My personal portfolio website: who I am, where I've worked, my projects, communi
 ![jsPDF](https://img.shields.io/badge/jsPDF-r%C3%A9sum%C3%A9%20in%20the%20browser-555)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
 
-> 🔗 **Live site:** [mateusmonteiro.dev](https://mateusmonteiro.dev)
+> 🔗 **Live site:** [mateusmonteiro.com](https://mateusmonteiro.com)
 
 ## Features
 
@@ -67,7 +67,7 @@ Then open `http://localhost:8000`.
 The site is deployed on **Vercel** with a custom domain:
 
 1. Vercel project linked to this repository (framework: *Other*, no build command).
-2. The `mateusmonteiro.dev` domain added under **Project → Settings → Domains**, with the `A` (root) and `CNAME` (`www`) records set at the registrar.
+2. The `mateusmonteiro.com` domain added under **Project → Settings → Domains**, with the `A` (root) and `CNAME` (`www`) records set at the registrar.
 3. Every `git push` to `main` publishes a new version, with HTTPS.
 
 If the domain changes, update `site` in `profile.links` in `content.js` (it's the link shown in the PDF footer).
